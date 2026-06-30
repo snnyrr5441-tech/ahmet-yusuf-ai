@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">Ahmet Yusuf AI</string>
+    <string name="title_activity_main">Ahmet Yusuf AI</string>
+    <string name="package_name">com.cnc.asistan.ahmetyusufai</string>
+    <string name="custom_url_scheme">com.cnc.asistan.ahmetyusufai</string>
+</resources>

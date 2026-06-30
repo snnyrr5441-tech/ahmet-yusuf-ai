@@ -1,0 +1,284 @@
+generator client {
+  provider = "prisma-client-js"
+}
+
+datasource db {
+  provider = "sqlite"
+  url      = env("DATABASE_URL")
+}
+
+model child_profiles {
+  id        String   @id
+  title     String
+  status    String   @default("aktif")
+  score     Int      @default(0)
+  date      String
+  tags      String   @default("[]")
+  payload   Json
+  createdAt DateTime @default(now())
+  updatedAt DateTime @updatedAt
+}
+
+model school_subjects {
+  id        String   @id
+  title     String
+  status    String   @default("aktif")
+  score     Int      @default(0)
+  date      String
+  tags      String   @default("[]")
+  payload   Json
+  createdAt DateTime @default(now())
+  updatedAt DateTime @updatedAt
+}
+
+model homework {
+  id        String   @id
+  title     String
+  status    String   @default("aktif")
+  score     Int      @default(0)
+  date      String
+  tags      String   @default("[]")
+  payload   Json
+  createdAt DateTime @default(now())
+  updatedAt DateTime @updatedAt
+}
+
+model exams {
+  id        String   @id
+  title     String
+  status    String   @default("aktif")
+  score     Int      @default(0)
+  date      String
+  tags      String   @default("[]")
+  payload   Json
+  createdAt DateTime @default(now())
+  updatedAt DateTime @updatedAt
+}
+
+model grades {
+  id        String   @id
+  title     String
+  status    String   @default("aktif")
+  score     Int      @default(0)
+  date      String
+  tags      String   @default("[]")
+  payload   Json
+  createdAt DateTime @default(now())
+  updatedAt DateTime @updatedAt
+}
+
+model attendance {
+  id        String   @id
+  title     String
+  status    String   @default("aktif")
+  score     Int      @default(0)
+  date      String
+  tags      String   @default("[]")
+  payload   Json
+  createdAt DateTime @default(now())
+  updatedAt DateTime @updatedAt
+}
+
+model teacher_notes {
+  id        String   @id
+  title     String
+  status    String   @default("aktif")
+  score     Int      @default(0)
+  date      String
+  tags      String   @default("[]")
+  payload   Json
+  createdAt DateTime @default(now())
+  updatedAt DateTime @updatedAt
+}
+
+model emotional_logs {
+  id        String   @id
+  title     String
+  status    String   @default("aktif")
+  score     Int      @default(0)
+  date      String
+  tags      String   @default("[]")
+  payload   Json
+  createdAt DateTime @default(now())
+  updatedAt DateTime @updatedAt
+}
+
+model character_logs {
+  id        String   @id
+  title     String
+  status    String   @default("aktif")
+  score     Int      @default(0)
+  date      String
+  tags      String   @default("[]")
+  payload   Json
+  createdAt DateTime @default(now())
+  updatedAt DateTime @updatedAt
+}
+
+model health_logs {
+  id        String   @id
+  title     String
+  status    String   @default("aktif")
+  score     Int      @default(0)
+  date      String
+  tags      String   @default("[]")
+  payload   Json
+  createdAt DateTime @default(now())
+  updatedAt DateTime @updatedAt
+}
+
+model sports_logs {
+  id        String   @id
+  title     String
+  status    String   @default("aktif")
+  score     Int      @default(0)
+  date      String
+  tags      String   @default("[]")
+  payload   Json
+  createdAt DateTime @default(now())
+  updatedAt DateTime @updatedAt
+}
+
+model reading_logs {
+  id        String   @id
+  title     String
+  status    String   @default("aktif")
+  score     Int      @default(0)
+  date      String
+  tags      String   @default("[]")
+  payload   Json
+  createdAt DateTime @default(now())
+  updatedAt DateTime @updatedAt
+}
+
+model technology_logs {
+  id        String   @id
+  title     String
+  status    String   @default("aktif")
+  score     Int      @default(0)
+  date      String
+  tags      String   @default("[]")
+  payload   Json
+  createdAt DateTime @default(now())
+  updatedAt DateTime @updatedAt
+}
+
+model finance_logs {
+  id        String   @id
+  title     String
+  status    String   @default("aktif")
+  score     Int      @default(0)
+  date      String
+  tags      String   @default("[]")
+  payload   Json
+  createdAt DateTime @default(now())
+  updatedAt DateTime @updatedAt
+}
+
+model family_activities {
+  id        String   @id
+  title     String
+  status    String   @default("aktif")
+  score     Int      @default(0)
+  date      String
+  tags      String   @default("[]")
+  payload   Json
+  createdAt DateTime @default(now())
+  updatedAt DateTime @updatedAt
+}
+
+model goals {
+  id        String   @id
+  title     String
+  status    String   @default("aktif")
+  score     Int      @default(0)
+  date      String
+  tags      String   @default("[]")
+  payload   Json
+  createdAt DateTime @default(now())
+  updatedAt DateTime @updatedAt
+}
+
+model habits {
+  id        String   @id
+  title     String
+  status    String   @default("aktif")
+  score     Int      @default(0)
+  date      String
+  tags      String   @default("[]")
+  payload   Json
+  createdAt DateTime @default(now())
+  updatedAt DateTime @updatedAt
+}
+
+model reports {
+  id        String   @id
+  title     String
+  status    String   @default("aktif")
+  score     Int      @default(0)
+  date      String
+  tags      String   @default("[]")
+  payload   Json
+  createdAt DateTime @default(now())
+  updatedAt DateTime @updatedAt
+}
+
+model calendar_events {
+  id        String   @id
+  title     String
+  status    String   @default("aktif")
+  score     Int      @default(0)
+  date      String
+  tags      String   @default("[]")
+  payload   Json
+  createdAt DateTime @default(now())
+  updatedAt DateTime @updatedAt
+}
+
+model rewards {
+  id        String   @id
+  title     String
+  status    String   @default("aktif")
+  score     Int      @default(0)
+  date      String
+  tags      String   @default("[]")
+  payload   Json
+  createdAt DateTime @default(now())
+  updatedAt DateTime @updatedAt
+}
+
+model parent_notes {
+  id        String   @id
+  title     String
+  status    String   @default("aktif")
+  score     Int      @default(0)
+  date      String
+  tags      String   @default("[]")
+  payload   Json
+  createdAt DateTime @default(now())
+  updatedAt DateTime @updatedAt
+}
+
+model backups {
+  id        String   @id
+  title     String
+  status    String   @default("aktif")
+  score     Int      @default(0)
+  date      String
+  tags      String   @default("[]")
+  payload   Json
+  createdAt DateTime @default(now())
+  updatedAt DateTime @updatedAt
+}
+
+model settings {
+  id        String   @id
+  title     String
+  status    String   @default("aktif")
+  score     Int      @default(0)
+  date      String
+  tags      String   @default("[]")
+  payload   Json
+  createdAt DateTime @default(now())
+  updatedAt DateTime @updatedAt
+}

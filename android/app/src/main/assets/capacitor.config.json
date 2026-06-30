@@ -1,0 +1,16 @@
+{
+	"appId": "com.cnc.asistan.ahmetyusufai",
+	"appName": "Ahmet Yusuf AI",
+	"webDir": "dist",
+	"bundledWebRuntime": false,
+	"server": {
+		"androidScheme": "https"
+	},
+	"plugins": {
+		"SplashScreen": {
+			"launchShowDuration": 900,
+			"backgroundColor": "#18324A",
+			"showSpinner": false
+		}
+	}
+}
